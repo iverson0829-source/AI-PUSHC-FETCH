@@ -14,5 +14,53 @@
       "sold_out": "又賣完了…明天早點來",
       "too_expensive": "這個價錢有點超出預算"
     }
+  },
+  {
+    "name": "路人甲",
+    "intro": "路過的客人",
+    "budget": 100,
+    "wants": ["招牌鍋貼"],
+    "hates": null,
+    "days": [1, 2, 3, 4, 5],
+    "count": 10,
+    "lines": {
+      "bought": "招牌鍋貼好酥，明天還要來！",
+      "hated_on_menu": "這道我真的不行，先走了",
+      "not_on_menu": "沒有招牌鍋貼？那我去別家",
+      "sold_out": "招牌又賣完了，下次早點來",
+      "too_expensive": "有點貴，這次先不買了"
+    }
+  },
+  {
+    "name": "路人乙",
+    "intro": "路過的客人",
+    "budget": 80,
+    "wants": ["韭菜鍋貼", "紅茶"],
+    "hates": null,
+    "days": [1, 2, 3, 4, 5],
+    "count": 10,
+    "lines": {
+      "bought": "韭菜鍋貼配紅茶，剛剛好！",
+      "hated_on_menu": "菜單上有我怕的，算了",
+      "not_on_menu": "今天沒有韭菜鍋貼啊…",
+      "sold_out": "賣光了？生意也太好了吧",
+      "too_expensive": "預算不夠，下次再來吃"
+    }
+  },
+  {
+    "name": "路人丙",
+    "intro": "路過的客人",
+    "budget": 60,
+    "wants": ["豆漿"],
+    "hates": null,
+    "days": [1, 2, 3, 4, 5],
+    "count": 10,
+    "lines": {
+      "bought": "一杯熱豆漿，暖到心裡",
+      "hated_on_menu": "看到那道菜就沒胃口了",
+      "not_on_menu": "沒賣豆漿喔？好可惜",
+      "sold_out": "豆漿賣完了，明天再來",
+      "too_expensive": "豆漿這麼貴？我再想想"
+    }
   }
 ]
