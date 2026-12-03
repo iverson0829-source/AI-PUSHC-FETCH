@@ -7,5 +7,14 @@
 //   outcome   'bought' | 'hated_on_menu' | 'not_on_menu' | 'sold_out' | 'too_expensive'
 // 回傳：要顯示在泡泡裡的那句話；不說話就回傳 null
 export function pickLine(customer, outcome) {
-  return customer.lines?.[outcome] ?? null;
+  // 客人沒有台詞，就不說話
+  if (!customer || !customer.lines) return null;
+
+  // 依照客人離開的原因，拿對應的那一句
+  const line = customer.lines[outcome];
+
+  // 這種情況沒寫台詞，或只寫了空白，也不說話
+  if (typeof line !== 'string' || line.trim() === '') return null;
+
+  return line.trim();
 }
