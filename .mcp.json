@@ -1,9 +1,10 @@
 {
-  "//": "專案層 MCP 設定。用 Claude Code 打開這個資料夾時會問你是否啟用；啟用後輸入 /mcp 應該看到 chrome-devtools。它讓 AI 能自己打開 http://localhost:5180、操作遊戲、讀 console、截圖。",
+  "//": "專案層 MCP 設定。用 Claude Code 打開這個資料夾時會問你是否啟用；啟用後輸入 /mcp 應該看到 chrome-devtools。它讓 AI 能自己打開 http://localhost:5180、操作遊戲、讀 console、截圖。需要本機裝有 Chrome。版本固定為 1.15.0，讓每個人用同一版；要升級時改這裡的版本號。-y 讓 npx 第一次下載時不用手動確認。第一次啟動要下載套件會比較慢，顯示連線失敗時用 /mcp 重新連線即可。",
   "mcpServers": {
     "chrome-devtools": {
+      "type": "stdio",
       "command": "npx",
-      "args": ["chrome-devtools-mcp@latest"]
+      "args": ["-y", "chrome-devtools-mcp@1.15.0"]
     }
   }
 }
